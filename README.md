@@ -78,14 +78,6 @@ python plot_sensitivity.py
 
 The observations are available under `outputs/pbmc/genomics/` as PNG and CSV files. The t-SNE step is descriptive-only and may take a few minutes. To regenerate the other plots but keep the saved t-SNE figure, use `python plot_genomics.py --skip-tsne`.
 
-## Regenerate report
-The archive includes all reported metrics, plot assets, representative generated paired profiles, model/training logs, source subsets and seed metadata, so the report can be regenerated without fitting again. Model checkpoints are not bundled.
-
-```bash
-python make_report.py --author "Your Name" --login "Brown Login"
-```
-Review the methodological claims and add your own reflection; do not submit unchanged without verifying the implementation and course policy.
-
 ## Repository layout
 - `run_experiment.py`: simulator, autoencoders, velocity fields, Heun sampling, metrics, interior/boundary benchmark.
 - `run_sensitivity.py`: synthetic MLP/resampling baselines and source, dimension, size sensitivity.
